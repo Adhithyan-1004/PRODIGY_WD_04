@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Livestream Technologies Internship | Adhithyan R</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Manrope', sans-serif;
+      background: #0f2027;
+      color: #ffffff;
+      min-height: 100vh;
+      position: relative;
+    }
+    #particles-js {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      z-index: -1;
+    }
+    main {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    .project-page {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(6px);
+      padding: 2rem;
+      border-radius: 12px;
+    }
+    h1, h2 { margin-bottom: 1rem; }
+    p, li {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #ecf0f1;
+    }
+    ul { padding-left: 1.5rem; }
+    .back-btn {
+      margin-top: 2rem;
+      display: inline-block;
+      background: #3498db;
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .back-btn:hover { background: #2c80b4; }
+
+    .cert-section {
+      margin-top: 2rem;
+    }
+    .cert-section h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: #ffffff;
+    }
+    .cert-img {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div id="particles-js"></div>
+  <main>
+    <div class="project-page">
+      <h1>🧑‍💻 Python Backend – Livestream Technologies <span style="font-size: 1rem; color: #aaa;">(Jan 2024 – Mar 2024)</span></h1>
+      <p>
+        During this internship, I worked on developing and maintaining backend systems for a live class platform.
+        My responsibilities included REST API development, database management, and integration of live streaming services.
+      </p>
+
+      <h2>🔍 Responsibilities</h2>
+      <ul>
+        <li>Developed RESTful APIs using Flask and Python</li>
+        <li>Managed user authentication, session control, and admin roles</li>
+        <li>Worked with MySQL to handle student and course data</li>
+        <li>Integrated third-party tools for video streaming</li>
+      </ul>
+
+      <h2>🛠 Tech Stack</h2>
+      <ul>
+        <li>Python, Flask</li>
+        <li>MySQL, Postman</li>
+        <li>Git & GitHub</li>
+      </ul>
+
+       <h2>📄Certificate </h2>
+<div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+  <img src="live.jpeg" 
+       alt="Livestream Certificate" 
+       style="max-width: 100%; width: 600px; border-radius: 10px; box-shadow: 0 0 15px rgba(255,255,255,0.1);" />
+</div>
+
+      <a class="back-btn" href="../index.html#internships">⬅️ Back to My Profile</a>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script>
+    particlesJS("particles-js", {
+      particles: {
+        number: { value: 60 },
+        color: { value: "#3498db" },
+        shape: { type: "circle" },
+        opacity: { value: 0.5 },
+        size: { value: 3 },
+        line_linked: {
+          enable: true,
+          distance: 120,
+          color: "#3498db",
+          opacity: 0.4,
+          width: 1
+        },
+        move: { enable: true, speed: 2 }
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: {
+          onhover: { enable: true, mode: "grab" },
+          onclick: { enable: true, mode: "push" }
+        },
+        modes: {
+          grab: { distance: 150, line_linked: { opacity: 0.5 } },
+          push: { particles_nb: 4 }
+        }
+      },
+      retina_detect: true
+    });
+  </script>
+</body>
+</html>

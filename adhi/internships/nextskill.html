@@ -1,0 +1,138 @@
+<!-- nextskill.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Stack Internship | Adhithyan R</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Manrope', sans-serif;
+      background: #0f2027;
+      color: #ffffff;
+      position: relative;
+      z-index: 0;
+      min-height: 100vh;
+    }
+    #particles-js {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      z-index: -1;
+    }
+    main {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    .project-page {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(6px);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+    }
+    h1, h2 { color: #ffffff; margin-bottom: 1rem; }
+    p, li {
+      color: #ecf0f1;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+    ul {
+      margin-top: 0.5rem;
+      padding-left: 1.5rem;
+    }
+    .back-btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 0.6rem 1.2rem;
+      background-color: #3498db;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+    .back-btn:hover { background-color: #2c80b4; }
+    a { color: #3498db; font-weight: bold; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media screen and (max-width: 768px) {
+      main { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <div id="particles-js"></div>
+  <main>
+    <div class="project-page">
+      <h1>🧑‍💻 Full Stack Internship – Nextskill Technologies <span style="font-size: 1rem; color: #aaa;">(Jan 2024 – Mar 2024)</span></h1>
+      <p>This project involved full-stack web development for a skill development platform. The internship emphasized both frontend and backend integration, creating a seamless user experience.</p>
+      <h2>🔍 Responsibilities & Contributions</h2>
+      <ul>
+        <li>Built responsive UI with HTML5, CSS3, JavaScript, and Bootstrap</li>
+        <li>Developed backend functionality using PHP and MySQL</li>
+        <li>Designed user dashboard and admin panel features</li>
+        <li>Handled database operations and query optimization</li>
+      </ul>
+      <h2>🛠 Technologies Used</h2>
+      <ul>
+        <li>🌐 HTML, CSS, JS, Bootstrap – Frontend</li>
+        <li>🐘 PHP – Server-side scripting</li>
+        <li>🗃️ MySQL – Database operations</li>
+      </ul>
+      <h2>🚀 Future Enhancements</h2>
+      <ul>
+        <li>Convert project into an MVC structure</li>
+        <li>Improve backend security (SQLi/XSS protection)</li>
+        <li>Deploy using Laravel or another PHP framework</li>
+      </ul>
+
+       <h2>📄Certificate </h2>
+<div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+  <img src="next.jpeg" 
+       alt="Nextskill Certificate" 
+       style="max-width: 100%; width: 600px; border-radius: 10px; box-shadow: 0 0 15px rgba(255,255,255,0.1);" />
+</div>
+
+      <a class="back-btn" href="../index.html#internships">⬅️ Back to My Profile</a>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script>
+    particlesJS("particles-js", {
+      particles: {
+        number: { value: 60 },
+        color: { value: "#3498db" },
+        shape: { type: "circle" },
+        opacity: { value: 0.5 },
+        size: { value: 3 },
+        line_linked: {
+          enable: true,
+          distance: 120,
+          color: "#3498db",
+          opacity: 0.4,
+          width: 1
+        },
+        move: { enable: true, speed: 2 }
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: {
+          onhover: { enable: true, mode: "grab" },
+          onclick: { enable: true, mode: "push" }
+        },
+        modes: {
+          grab: { distance: 150, line_linked: { opacity: 0.5 } },
+          push: { particles_nb: 4 }
+        }
+      },
+      retina_detect: true
+    });
+  </script>
+</body>
+</html>
+
+

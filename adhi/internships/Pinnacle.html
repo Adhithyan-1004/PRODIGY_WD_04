@@ -1,0 +1,105 @@
+<!-- pinnacle.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artificial Intelligence Internship – Pinnacle Labs | Adhithyan R</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Manrope', sans-serif;
+      background: #0f2027;
+      color: #ffffff;
+      min-height: 100vh;
+      position: relative;
+    }
+    #particles-js {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      z-index: -1;
+    }
+    main {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    .project-page {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(6px);
+      padding: 2rem;
+      border-radius: 12px;
+    }
+    h1, h2 { color: #ffffff; margin-bottom: 1rem; }
+    p, li { font-size: 1.1rem; line-height: 1.7; color: #ecf0f1; }
+    ul { padding-left: 1.5rem; }
+    .back-btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 0.6rem 1.2rem;
+      background-color: #3498db;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .back-btn:hover { background-color: #2c80b4; }
+    img.task-image {
+      margin-top: 1.5rem;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 700px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div id="particles-js"></div>
+  <main>
+    <div class="project-page">
+      <h1>🧠 Artificial Intelligence Internship – Pinnacle Labs <span style="font-size: 1rem; color: #ccc;">(Jul 2025 –  Present)</span></h1>
+      <p>This one-month immersive internship focused on Artificial Intelligence fundamentals and project-based learning. The structure encouraged practical implementation and public sharing for real-world exposure.</p>
+     
+      <h2>📌 Task Provided</h2>
+      <ul>
+        <li><strong>Resume Parser:</strong> Develop an AI system to extract and organize information from resumes to improve HR processes.</li>
+        <li><strong>Translator App:</strong> Build an AI-powered real-time translation tool to break language barriers and promote global communication.</li>
+        <li><strong>Teachable Machine:</strong> Create an AI that learns from user input and adapts to different machine learning applications.</li>
+        <li><strong>Autocorrect Tool:</strong> Design an AI-driven text autocorrection tool to improve typing accuracy and communication.</li>
+      </ul>
+
+      <h2>📎 Offer Letter</h2>
+<div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+  <img src="Pinnacle_Offer.jpeg" 
+       alt="Pinnacle Offer Letter" 
+       style="max-width: 100%; width: 600px; border-radius: 10px; box-shadow: 0 0 15px rgba(255,255,255,0.1);" />
+</div>
+
+      <a class="back-btn" href="../index.html#internships">⬅️ Back to My Profile</a>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script>
+    particlesJS("particles-js", {
+      particles: {
+        number: { value: 60 }, color: { value: "#3498db" },
+        shape: { type: "circle" }, opacity: { value: 0.5 }, size: { value: 3 },
+        line_linked: { enable: true, distance: 120, color: "#3498db", opacity: 0.4, width: 1 },
+        move: { enable: true, speed: 2 }
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: {
+          onhover: { enable: true, mode: "grab" }, onclick: { enable: true, mode: "push" }
+        },
+        modes: {
+          grab: { distance: 150, line_linked: { opacity: 0.5 } }, push: { particles_nb: 4 }
+        }
+      }, retina_detect: true
+    });
+  </script>
+</body>
+</html>

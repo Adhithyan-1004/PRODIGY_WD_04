@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adhithyan R</title>
+
+  <!-- Fonts & AOS -->
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Particles.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Manrope', sans-serif;
+      background-color: #0f2027;
+      color: #ffffff;
+      position: relative;
+      z-index: 0;
+    }
+
+    #particles-js {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.9);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      width: 100%;
+      z-index: 999;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      flex-wrap: wrap;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a, header h1 {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      background-color: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(6px);
+      border-radius: 12px;
+      margin-bottom: 30px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero-img-centered img {
+      width: 160px;
+      border-radius: 50%;
+      margin-top: 20px;
+      border: 4px solid #fff;
+    }
+
+    .resume-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 0.7rem 1.4rem;
+      background-color: #28a745;
+      color: white;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .resume-btn:hover {
+      background-color: #218838;
+    }
+
+    .project-card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1.5rem;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .project-btn {
+      background-color: #3498db;
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border: none;
+      border-radius: 6px;
+      margin-top: 0.8rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .project-btn:hover {
+      background-color: #2c80b4;
+    }
+
+    .contact-container {
+      max-width: 600px;
+      margin: auto;
+      background-color: rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(10px);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      text-align: center;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 1rem;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      background-color: rgba(255, 255, 255, 0.1);
+      color: #fff;
+    }
+
+    .contact-form input::placeholder,
+    .contact-form textarea::placeholder {
+      color: #aaa;
+    }
+
+    .contact-form button {
+      background-color: #3498db;
+      color: white;
+      font-weight: bold;
+      padding: 0.8rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background-color: #2c80b4;
+    }
+
+    .social-icons {
+      margin-top: 2rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    .social-icons img {
+      width: 36px;
+      height: 36px;
+      transition: transform 0.3s ease;
+      background: #ffffff;
+      border-radius: 50%;
+      padding: 6px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .social-icons a:hover img {
+      transform: scale(1.2) rotate(8deg);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.8);
+    }
+
+    #topBtn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: none;
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 50%;
+      z-index: 999;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .nav-links {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body onload="AOS.init()">
+  <div id="particles-js"></div>
+  <header>
+    <h1>Hello I'm Adhithyan R</h1>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certifications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#internships">Internships</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="Adhithyan Resume with photo.pdf" download target="_blank">Resume</a></li>
+    </ul>
+  </header>
+
+  <section class="hero" data-aos="fade-up">
+    <h1>ADHITHYAN R</h1>
+    <p>AI & NLP Enthusiast</p>
+    <p>Building intelligent systems with code and creativity</p>
+    <div class="hero-img-centered">
+      <img src="profile.jpg" alt="Adhithyan's Profile Picture" />
+    </div>
+    <a href="Adhithyan Resume with photo.pdf" target="_blank" class="resume-btn" download>📄 Download Resume</a>
+  </section>
+
+  <section id="about" class="section" data-aos="fade-up">
+    <h2>About Me</h2>
+    <p>I am an aspiring AI developer passionate about NLP. With experience in Python, Java, and front-end technologies, I enjoy building solutions like chatbots and gesture-controlled interfaces.</p>
+  </section>
+
+  <section id="education" class="section" data-aos="fade-up">
+    <h2>Education</h2>
+    <p><strong>College:</strong> P.A. College of Engineering and Technology, Pollachi<br>B.Tech – CGPA: 8.00 (Ongoing)</p>
+    <p><strong>School:</strong> SRMHSS, Perambalur<br>12th: 80% | 10th: 95.6%</p>
+  </section>
+
+  <section id="projects" class="section" data-aos="fade-up">
+  <h2>Projects</h2>
+
+  <div class="project-card">
+    <h3>🌦️ Real Time Voice Translator <span style="font-size: 1rem; color: #aaa;">(Jan 2025 – Feb 2025)</span></h3>
+    <p>This project enables real-time voice translation using speech recognition and text-to-speech synthesis.</p>
+    <button onclick="location.href='projects/Voice-Translator.html'" class="project-btn">View Project</button>
+  </div>
+
+  <div class="project-card">
+    <h3>🤖 Chatbot using NLP <span style="font-size: 1rem; color: #aaa;">(Dec 2024 – Jan 2025)</span></h3>
+    <p>Conversational chatbot using NLTK and Flask for intelligent user interactions.</p>
+    <button onclick="location.href='projects/chatbot.html'" class="project-btn">View Project</button>
+  </div>
+
+  <div class="project-card">
+    <h3>🌦️ Weather Forecast App <span style="font-size: 1rem; color: #aaa;">(Sep 2024 – Oct 2024)</span></h3>
+    <p>Displays real-time weather conditions using OpenWeatherMap API.</p>
+    <button onclick="location.href='projects/weather-app.html'" class="project-btn">View Project</button>
+  </div>
+
+  <div class="project-card">
+    <h3>🖱️ Virtual Mouse <span style="font-size: 1rem; color: #aaa;">(Jan 2024 – Feb 2024)</span></h3>
+    <p>Gesture-controlled mouse with OpenCV and MediaPipe for contactless navigation.</p>
+    <button onclick="location.href='projects/virtual-mouse.html'" class="project-btn">View Project</button>
+  </div>
+
+  <div class="project-card">
+    <h3>🏨 Hotel Management System <span style="font-size: 1rem; color: #aaa;">(Jan 2023)</span></h3>
+    <p>Python-based system to manage bookings, billing, and customer data with GUI.</p>
+    <button onclick="location.href='projects/hotel-management.html'" class="project-btn">View Project</button>
+  </div>
+</section>
+
+  <section id="certificates" class="section" data-aos="fade-up">
+    <h2>Certifications</h2>
+    <ul>
+      <li>📜 Text Classification – Great Learning</li>
+      <li>📜 NLP Language Detection – Great Learning</li>
+      <li>📜 Jupyter Notebook – Great Learning</li>
+      <li>📜 Machine Learning Basics – Simplilearn</li>
+    </ul>
+  </section>
+
+  <section id="skills" class="section" data-aos="fade-up">
+    <h2>Skills</h2>
+    <p><strong>🛠️ Languages:</strong> Python, Java, HTML, CSS, JavaScript</p>
+    <p><strong>🛠️ Tools:</strong> Git, SQL, DBMS, Matplotlib, Seaborn</p>
+    <p><strong>🛠️ Soft Skills:</strong> Communication, Leadership, Adaptability</p>
+  </section>
+<section id="internships" class="section" data-aos="fade-up">
+  <h2>Internships</h2>
+
+  <div class="project-card">
+    <h3>📊 Machine Learning – CodSoft <span style="font-size: 0.9rem; color: #ccc;">(Jul 2025 – Present)</span></h3>
+    <p>Completed a virtual internship focused on core ML concepts and hands-on implementation tasks.</p>
+    <button onclick="location.href='internships/CodSoft.html'" class="project-btn">View Details</button>
+  </div>
+
+  <div class="project-card">
+    <h3>🧠 Artificial Intelligence – Pinnacle Labs <span style="font-size: 0.9rem; color: #ccc;">(Jul 2025 – Present)</span></h3>
+    <p>Immersive one-month program focusing on practical AI systems and software development.</p>
+    <button onclick="location.href='internships/Pinnacle.html'" class="project-btn">View Details</button> 
+  </div>
+
+  <div class="project-card">
+    <h3>🤖 AI & Robotics – IHub Robotics <span style="font-size: 0.9rem; color: #ccc;">(May 2025 – Jun 2025)</span></h3>
+    <p>Created intelligent quadruped robot with sensor and camera integration.</p>
+    <button onclick="location.href='internships/ihub.html'" class="project-btn">View Details</button>
+  </div>
+
+  <div class="project-card">
+    <h3>🌐 Full Stack – Nextskill Technologies <span style="font-size: 0.9rem; color: #ccc;">(Dec 2024)</span></h3>
+    <p>Developed full stack web portals with user/admin modules.</p>
+    <button onclick="location.href='internships/nextskill.html'" class="project-btn">View Details</button>
+  </div>
+
+  <div class="project-card">
+    <h3>🧑‍💻 Python Backend – Livestream Technologies <span style="font-size: 0.9rem; color: #ccc;">(Jun 2024)</span></h3>
+    <p>Worked on live streaming backend systems using Flask & MySQL.</p>
+    <button onclick="location.href='internships/livestream.html'" class="project-btn">View Details</button>
+  </div>
+</section>
+
+
+
+
+  <section id="achievements" class="section" data-aos="fade-up">
+    <h2>Achievements</h2>
+    <ul>
+      <li>🏆 First Prize in "Art of Paper" at Sengundar College of Engineering</li>
+      <li>🥈 Second Prize in "Techgenesis" at PACET, Pollachi</li>
+      <li>🎓 Presented at 5+ national symposiums</li>
+    </ul>
+  </section>
+
+ <section id="contact" class="section" data-aos="fade-up">
+    <div class="contact-container">
+      <h2>Contact Me</h2>
+      <form class="contact-form" action="https://formsubmit.co/adhithyanraja2004@gmail.com" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <div class="social-icons">
+        <a href="mailto:adhithyanraja2004@gmail.com"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Email" /></a>
+        <a href="https://www.linkedin.com/in/adhithyan-r-/"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn" /></a>
+        <a href="https://github.com/Adhithyan-1004"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub" /></a>
+        <a href="https://www.youtube.com/@AdhithyanR"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube" /></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Adhithyan R | Engineered with Logic, ❤️ Designed with Heart</p>
+  </footer>
+
+  <button onclick="topFunction()" id="topBtn">⬆️</button>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+
+    window.onscroll = function () {
+      const btn = document.getElementById("topBtn");
+      btn.style.display = (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) ? "block" : "none";
+    };
+
+    function topFunction() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    particlesJS("particles-js", {
+      particles: {
+        number: { value: 80 },
+        color: { value: "#ffffff" },
+        shape: { type: "circle" },
+        opacity: { value: 0.5 },
+        size: { value: 3 },
+        line_linked: {
+          enable: true,
+          distance: 150,
+          color: "#ffffff",
+          opacity: 0.4,
+          width: 1
+        },
+        move: { enable: true, speed: 2 }
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot Project | Adhithyan R</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Base Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Manrope', sans-serif;
+      background: #0f2027;
+      color: #ffffff;
+      position: relative;
+      z-index: 0;
+      min-height: 100vh;
+    }
+
+    /* Particle Background */
+    #particles-js {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      z-index: -1;
+    }
+
+    main {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .project-page {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(6px);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+    }
+
+    h1, h2 {
+      color: #ffffff;
+      margin-bottom: 1rem;
+    }
+
+    p, li {
+      color: #ecf0f1;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    ul {
+      margin-top: 0.5rem;
+      padding-left: 1.5rem;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 0.6rem 1.2rem;
+      background-color: #3498db;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #2c80b4;
+    }
+
+    a {
+      color: #3498db;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media screen and (max-width: 768px) {
+      main {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <div id="particles-js"></div>
+
+  <main>
+    <div class="project-page">
+      <h1>🤖 Chatbot using NLP</h1>
+      <p>
+        This project showcases a conversational chatbot developed using Python and the Natural Language Toolkit (NLTK).
+        The chatbot interacts with users in real-time by identifying user intent and responding with pre-defined answers.
+        It serves as an introductory yet functional example of how Natural Language Processing can be applied to automate conversations.
+      </p>
+
+      <h2>🔍 Key Features</h2>
+      <ul>
+        <li>Processes and understands user input text (tokenization and stemming)</li>
+        <li>Detects user intent using basic NLP logic and a custom intents JSON</li>
+        <li>Generates responses dynamically based on identified intents</li>
+        <li>Built entirely in Python with Jupyter Notebook for demonstration</li>
+        <li>Lightweight and ideal for educational use or base expansion</li>
+      </ul>
+
+      <h2>🛠 Technologies Used</h2>
+      <ul>
+        <li>🧠 <strong>Python</strong> – core logic and backend</li>
+        <li>📚 <strong>NLTK</strong> – text preprocessing (tokenization, stemming)</li>
+        <li>📝 <strong>Jupyter Notebook</strong> – development & testing interface</li>
+      </ul>
+
+      <h2>🚀 Improvements & Future Scope</h2>
+      <ul>
+        <li>Integrate a neural network (e.g. with TensorFlow or PyTorch) for advanced intent recognition</li>
+        <li>Deploy as a Flask or Django web service</li>
+        <li>Expand knowledge base and enable API querying (e.g., for FAQs)</li>
+        <li>Add GUI with Tkinter or web frontend</li>
+      </ul>
+
+      <p>
+        🔗 <a href="https://github.com/Adhithyan-1004/Chatbot" target="_blank">
+          View on GitHub
+        </a>
+      </p>
+
+      <a class="back-btn" href="../index.html#projects">⬅️ Back to My Profile</a>
+    </div>
+  </main>
+
+  <!-- Particles.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <!-- Particles Configuration -->
+  <script>
+    particlesJS("particles-js", {
+      particles: {
+        number: { value: 60 },
+        color: { value: "#3498db" },
+        shape: { type: "circle" },
+        opacity: { value: 0.5 },
+        size: { value: 3 },
+        line_linked: {
+          enable: true,
+          distance: 120,
+          color: "#3498db",
+          opacity: 0.4,
+          width: 1
+        },
+        move: { enable: true, speed: 2 }
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: {
+          onhover: { enable: true, mode: "grab" },
+          onclick: { enable: true, mode: "push" }
+        },
+        modes: {
+          grab: { distance: 150, line_linked: { opacity: 0.5 } },
+          push: { particles_nb: 4 }
+        }
+      },
+      retina_detect: true
+    });
+  </script>
+
+</body>
+</html>

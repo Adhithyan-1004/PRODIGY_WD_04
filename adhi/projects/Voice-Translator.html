@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real-Time Voice Translator | Adhithyan R</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Particles.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Manrope', sans-serif;
+      background: #0f2027;
+      color: #ffffff;
+      position: relative;
+      min-height: 100vh;
+      z-index: 0;
+    }
+
+    #particles-js {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      z-index: -1;
+    }
+
+    main {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .project-page {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(6px);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+    }
+
+    h1, h2 {
+      color: #ffffff;
+      margin-bottom: 1rem;
+    }
+
+    p, li {
+      color: #ecf0f1;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    ul {
+      margin-top: 0.5rem;
+      padding-left: 1.5rem;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 0.6rem 1.2rem;
+      background-color: #3498db;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #2c80b4;
+    }
+
+    a {
+      color: #3498db;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media screen and (max-width: 768px) {
+      main {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <div id="particles-js"></div>
+
+  <main>
+    <div class="project-page">
+      <h1>🌐 Real-Time Voice Translator</h1>
+
+      <h2>🔍 Introduction</h2>
+      <p>This project enables real-time voice translation using speech recognition and text-to-speech synthesis. By combining voice input, language translation, and output audio playback, it facilitates multilingual communication across language barriers.</p>
+
+      <h2>🎯 Objective</h2>
+      <p>To build a speech-to-speech translator that captures spoken language, translates it in real time, and plays it back in another language — ideal for real-time communication and accessibility.</p>
+
+      <h2>🧠 Problem Statement</h2>
+      <p>Language differences are a major communication hurdle in global interactions. This project addresses that by creating a real-time voice translator that requires no typing, only speaking.</p>
+
+      <h2>🛠️ System Summary</h2>
+      <ul>
+        <li>Captures audio using the microphone</li>
+        <li>Converts speech to text using SpeechRecognition</li>
+        <li>Translates text using Deep-Translator (Google Translate)</li>
+        <li>Plays back translated speech via gTTS (Google Text-to-Speech)</li>
+        <li>Runs in a simple Python GUI (Tkinter or CLI)</li>
+      </ul>
+
+      <h2>📋 Key Features</h2>
+      <ul>
+        <li>Real-time voice input and output</li>
+        <li>Supports multiple languages</li>
+        <li>Minimal latency and high accuracy</li>
+        <li>Easy to use and lightweight</li>
+        <li>Cross-platform Python application</li>
+      </ul>
+
+      <h2>✅ Results</h2>
+      <p>The translator functions smoothly with acceptable speed and accuracy, allowing users to converse between languages like English, Spanish, French, and more using only voice commands.</p>
+
+      <h2>📚 References</h2>
+      <ul>
+        <li>Google Speech Recognition API</li>
+        <li>Deep-Translator Python Library</li>
+        <li>gTTS (Google Text-to-Speech)</li>
+        <li>Open-source projects on GitHub</li>
+      </ul>
+
+      <p>
+        🔗 <a href="https://github.com/Adhithyan-1004/real-time-voice-translator" target="_blank">
+          View on GitHub
+        </a>
+      </p>
+
+      <a class="back-btn" href="../index.html#projects">⬅️ Back to My Profile</a>
+    </div>
+  </main>
+
+  <script>
+    particlesJS("particles-js", {
+      particles: {
+        number: { value: 70 },
+        color: { value: "#3498db" },
+        shape: { type: "circle" },
+        opacity: { value: 0.5 },
+        size: { value: 3 },
+        line_linked: {
+          enable: true,
+          distance: 130,
+          color: "#3498db",
+          opacity: 0.4,
+          width: 1
+        },
+        move: { enable: true, speed: 2 }
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: {
+          onhover: { enable: true, mode: "grab" },
+          onclick: { enable: true, mode: "push" }
+        },
+        modes: {
+          grab: { distance: 140, line_linked: { opacity: 0.6 } },
+          push: { particles_nb: 4 }
+        }
+      },
+      retina_detect: true
+    });
+  </script>
+
+</body>
+</html>
